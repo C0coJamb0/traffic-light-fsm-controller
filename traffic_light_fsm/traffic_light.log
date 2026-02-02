@@ -1,0 +1,401 @@
+2026-02-02 17:45:59 | INFO | traffic_light | Application started. Config=config/config.json ui=tk
+2026-02-02 17:45:59 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.99s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:45:59 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.94s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:45:59 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.87s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:45:59 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.82s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:45:59 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.77s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:45:59 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.70s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:45:59 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.64s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:45:59 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.58s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:45:59 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.52s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:00 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.46s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:00 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.39s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:00 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.33s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:00 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.27s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:00 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.21s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:00 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.14s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:00 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.08s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:00 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.02s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:00 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.95s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:00 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.89s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:00 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.83s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:00 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.77s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:00 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.70s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:00 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.64s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:00 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.58s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:00 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.52s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:01 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.45s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:01 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.39s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:01 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.33s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:01 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.27s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:01 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.21s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:01 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.14s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:01 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.08s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:01 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.02s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:01 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.96s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:01 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.89s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:01 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.83s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:01 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.77s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:01 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.71s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:01 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.65s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:01 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.59s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:01 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.54s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:02 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.49s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:02 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.44s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:02 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.38s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:02 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.33s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:02 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.28s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:02 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.21s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:02 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.16s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:02 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.11s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:02 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.06s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:02 | INFO | traffic_light | EVENT CMD_SET_MODE mode=EMERGENCY manual=None
+2026-02-02 17:46:02 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=1.00s
+2026-02-02 17:46:02 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=0.94s
+2026-02-02 17:46:02 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=0.88s
+2026-02-02 17:46:02 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=0.81s
+2026-02-02 17:46:02 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=0.75s
+2026-02-02 17:46:02 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=0.69s
+2026-02-02 17:46:02 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=0.63s
+2026-02-02 17:46:02 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=0.57s
+2026-02-02 17:46:02 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=0.50s
+2026-02-02 17:46:02 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=0.44s
+2026-02-02 17:46:03 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=0.38s
+2026-02-02 17:46:03 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=0.32s
+2026-02-02 17:46:03 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=0.25s
+2026-02-02 17:46:03 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=0.19s
+2026-02-02 17:46:03 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=0.13s
+2026-02-02 17:46:03 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=0.07s
+2026-02-02 17:46:03 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=0.01s
+2026-02-02 17:46:03 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_OFF N=OFF | S=OFF | E=OFF | W=OFF t_left=1.00s
+2026-02-02 17:46:03 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_OFF N=OFF | S=OFF | E=OFF | W=OFF t_left=0.94s
+2026-02-02 17:46:03 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_OFF N=OFF | S=OFF | E=OFF | W=OFF t_left=0.87s
+2026-02-02 17:46:03 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_OFF N=OFF | S=OFF | E=OFF | W=OFF t_left=0.81s
+2026-02-02 17:46:03 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_OFF N=OFF | S=OFF | E=OFF | W=OFF t_left=0.76s
+2026-02-02 17:46:03 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_OFF N=OFF | S=OFF | E=OFF | W=OFF t_left=0.71s
+2026-02-02 17:46:03 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_OFF N=OFF | S=OFF | E=OFF | W=OFF t_left=0.66s
+2026-02-02 17:46:03 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_OFF N=OFF | S=OFF | E=OFF | W=OFF t_left=0.59s
+2026-02-02 17:46:03 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_OFF N=OFF | S=OFF | E=OFF | W=OFF t_left=0.53s
+2026-02-02 17:46:04 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_OFF N=OFF | S=OFF | E=OFF | W=OFF t_left=0.47s
+2026-02-02 17:46:04 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_OFF N=OFF | S=OFF | E=OFF | W=OFF t_left=0.41s
+2026-02-02 17:46:04 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_OFF N=OFF | S=OFF | E=OFF | W=OFF t_left=0.35s
+2026-02-02 17:46:04 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_OFF N=OFF | S=OFF | E=OFF | W=OFF t_left=0.28s
+2026-02-02 17:46:04 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_OFF N=OFF | S=OFF | E=OFF | W=OFF t_left=0.22s
+2026-02-02 17:46:04 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_OFF N=OFF | S=OFF | E=OFF | W=OFF t_left=0.16s
+2026-02-02 17:46:04 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_OFF N=OFF | S=OFF | E=OFF | W=OFF t_left=0.10s
+2026-02-02 17:46:04 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_OFF N=OFF | S=OFF | E=OFF | W=OFF t_left=0.03s
+2026-02-02 17:46:04 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=1.00s
+2026-02-02 17:46:04 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=0.94s
+2026-02-02 17:46:04 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=0.88s
+2026-02-02 17:46:04 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=0.81s
+2026-02-02 17:46:04 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=0.75s
+2026-02-02 17:46:04 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=0.69s
+2026-02-02 17:46:04 | INFO | traffic_light | SNAPSHOT mode=EMERGENCY state=E_BLINK_ON N=YELLOW | S=YELLOW | E=YELLOW | W=YELLOW t_left=0.63s
+2026-02-02 17:46:04 | INFO | traffic_light | EVENT CMD_SET_MODE mode=MANUAL manual=None
+2026-02-02 17:46:04 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:04 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:05 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:05 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:05 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:05 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:05 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:05 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:05 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:05 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:05 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:05 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:05 | INFO | traffic_light | EVENT CMD_MANUAL_SET mode=None manual=M_NS_T_G
+2026-02-02 17:46:05 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=0.00s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:05 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=0.00s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:05 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=0.00s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:05 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=0.00s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:05 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=0.00s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:05 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=0.00s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:05 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=0.00s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:46:05 | INFO | traffic_light | EVENT CMD_MANUAL_SET mode=None manual=M_NS_L_Y
+2026-02-02 17:46:05 | WARNING | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s WARNING=Safe switch via ALL_RED to M_NS_L_Y
+2026-02-02 17:46:05 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_L_Y N=RED + L:YELLOW | S=RED + L:YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:05 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_L_Y N=RED + L:YELLOW | S=RED + L:YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:06 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_L_Y N=RED + L:YELLOW | S=RED + L:YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:06 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_L_Y N=RED + L:YELLOW | S=RED + L:YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:06 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_L_Y N=RED + L:YELLOW | S=RED + L:YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:06 | INFO | traffic_light | EVENT CMD_MANUAL_SET mode=None manual=M_EW_L_G
+2026-02-02 17:46:06 | WARNING | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s WARNING=Safe switch via ALL_RED to M_EW_L_G
+2026-02-02 17:46:06 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_L_G N=RED | S=RED | E=RED + L:GREEN | W=RED + L:GREEN t_left=0.00s allowed=[EW_LEFT]
+2026-02-02 17:46:06 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_L_G N=RED | S=RED | E=RED + L:GREEN | W=RED + L:GREEN t_left=0.00s allowed=[EW_LEFT]
+2026-02-02 17:46:06 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_L_G N=RED | S=RED | E=RED + L:GREEN | W=RED + L:GREEN t_left=0.00s allowed=[EW_LEFT]
+2026-02-02 17:46:06 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_L_G N=RED | S=RED | E=RED + L:GREEN | W=RED + L:GREEN t_left=0.00s allowed=[EW_LEFT]
+2026-02-02 17:46:06 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_L_G N=RED | S=RED | E=RED + L:GREEN | W=RED + L:GREEN t_left=0.00s allowed=[EW_LEFT]
+2026-02-02 17:46:06 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_L_G N=RED | S=RED | E=RED + L:GREEN | W=RED + L:GREEN t_left=0.00s allowed=[EW_LEFT]
+2026-02-02 17:46:06 | INFO | traffic_light | EVENT CMD_MANUAL_SET mode=None manual=M_NS_L_Y
+2026-02-02 17:46:06 | WARNING | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s WARNING=Safe switch via ALL_RED to M_NS_L_Y
+2026-02-02 17:46:06 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_L_Y N=RED + L:YELLOW | S=RED + L:YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:06 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_L_Y N=RED + L:YELLOW | S=RED + L:YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:06 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_L_Y N=RED + L:YELLOW | S=RED + L:YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:06 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_L_Y N=RED + L:YELLOW | S=RED + L:YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:06 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_L_Y N=RED + L:YELLOW | S=RED + L:YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:06 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_L_Y N=RED + L:YELLOW | S=RED + L:YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:06 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_L_Y N=RED + L:YELLOW | S=RED + L:YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:06 | INFO | traffic_light | EVENT CMD_MANUAL_SET mode=None manual=M_NS_T_Y
+2026-02-02 17:46:06 | WARNING | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s WARNING=Safe switch via ALL_RED to M_NS_T_Y
+2026-02-02 17:46:06 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_T_Y N=YELLOW | S=YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:06 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_T_Y N=YELLOW | S=YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:07 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_T_Y N=YELLOW | S=YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:07 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_T_Y N=YELLOW | S=YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:07 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_T_Y N=YELLOW | S=YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:07 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_T_Y N=YELLOW | S=YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:07 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_T_Y N=YELLOW | S=YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:07 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_T_Y N=YELLOW | S=YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:07 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_T_Y N=YELLOW | S=YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:07 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_T_Y N=YELLOW | S=YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:07 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_T_Y N=YELLOW | S=YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:07 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_T_Y N=YELLOW | S=YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:07 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_T_Y N=YELLOW | S=YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:07 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_T_Y N=YELLOW | S=YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:07 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_T_Y N=YELLOW | S=YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:07 | INFO | traffic_light | EVENT CMD_MANUAL_SET mode=None manual=M_NS_L_Y
+2026-02-02 17:46:07 | WARNING | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s WARNING=Safe switch via ALL_RED to M_NS_L_Y
+2026-02-02 17:46:07 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_L_Y N=RED + L:YELLOW | S=RED + L:YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:07 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_L_Y N=RED + L:YELLOW | S=RED + L:YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:07 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_L_Y N=RED + L:YELLOW | S=RED + L:YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:07 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_L_Y N=RED + L:YELLOW | S=RED + L:YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:07 | INFO | traffic_light | EVENT CMD_MANUAL_SET mode=None manual=M_EW_T_Y
+2026-02-02 17:46:07 | WARNING | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s WARNING=Safe switch via ALL_RED to M_EW_T_Y
+2026-02-02 17:46:07 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_Y N=RED | S=RED | E=YELLOW | W=YELLOW t_left=0.00s
+2026-02-02 17:46:08 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_Y N=RED | S=RED | E=YELLOW | W=YELLOW t_left=0.00s
+2026-02-02 17:46:08 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_Y N=RED | S=RED | E=YELLOW | W=YELLOW t_left=0.00s
+2026-02-02 17:46:08 | INFO | traffic_light | EVENT CMD_MANUAL_SET mode=None manual=M_ALL_RED
+2026-02-02 17:46:08 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:08 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:08 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:08 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:08 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:08 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:08 | INFO | traffic_light | EVENT CMD_MANUAL_SET mode=None manual=M_EW_T_Y
+2026-02-02 17:46:08 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_Y N=RED | S=RED | E=YELLOW | W=YELLOW t_left=0.00s
+2026-02-02 17:46:08 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_Y N=RED | S=RED | E=YELLOW | W=YELLOW t_left=0.00s
+2026-02-02 17:46:08 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_Y N=RED | S=RED | E=YELLOW | W=YELLOW t_left=0.00s
+2026-02-02 17:46:08 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_Y N=RED | S=RED | E=YELLOW | W=YELLOW t_left=0.00s
+2026-02-02 17:46:08 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_Y N=RED | S=RED | E=YELLOW | W=YELLOW t_left=0.00s
+2026-02-02 17:46:08 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_Y N=RED | S=RED | E=YELLOW | W=YELLOW t_left=0.00s
+2026-02-02 17:46:08 | INFO | traffic_light | EVENT CMD_MANUAL_SET mode=None manual=M_NS_L_Y
+2026-02-02 17:46:08 | WARNING | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s WARNING=Safe switch via ALL_RED to M_NS_L_Y
+2026-02-02 17:46:08 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_L_Y N=RED + L:YELLOW | S=RED + L:YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:08 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_L_Y N=RED + L:YELLOW | S=RED + L:YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:08 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_NS_L_Y N=RED + L:YELLOW | S=RED + L:YELLOW | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:08 | INFO | traffic_light | EVENT CMD_MANUAL_SET mode=None manual=M_EW_T_G
+2026-02-02 17:46:08 | WARNING | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s WARNING=Safe switch via ALL_RED to M_EW_T_G
+2026-02-02 17:46:08 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:08 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:08 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:09 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:09 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:09 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:09 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:09 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:09 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:09 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:09 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:09 | INFO | traffic_light | EVENT CMD_MANUAL_SET mode=None manual=M_ALL_RED
+2026-02-02 17:46:09 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:09 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:09 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:09 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:09 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:09 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:09 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:09 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:09 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:09 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:09 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:09 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_ALL_RED N=RED | S=RED | E=RED | W=RED t_left=0.00s
+2026-02-02 17:46:10 | INFO | traffic_light | EVENT CMD_MANUAL_SET mode=None manual=M_EW_T_G
+2026-02-02 17:46:10 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:10 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:10 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:10 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:10 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:10 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:10 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:10 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:10 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:10 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:10 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:10 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:10 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:10 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:10 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:10 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:10 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:11 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:11 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:11 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:11 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:11 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:11 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:11 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:11 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:11 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:11 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:11 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:11 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:11 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:11 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:11 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:11 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:11 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:12 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:12 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:12 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:12 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:12 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:12 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:12 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:12 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:12 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:12 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:12 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:12 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:12 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:12 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:12 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:12 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:13 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:13 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:13 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:13 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:13 | INFO | traffic_light | SNAPSHOT mode=MANUAL state=M_EW_T_G N=RED | S=RED | E=GREEN | W=GREEN t_left=0.00s allowed=[EW_STRAIGHT,EW_RIGHT]
+2026-02-02 17:46:13 | INFO | traffic_light | Application stopped (tk).
+2026-02-02 17:56:04 | INFO | traffic_light | Application started. Config=config\config.json ui=cli
+2026-02-02 17:56:04 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.96s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:04 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.91s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:04 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.86s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:04 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.81s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:04 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.76s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:04 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.71s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:04 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.66s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:04 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.60s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:04 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.55s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:04 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.50s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:04 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.45s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:04 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.40s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:04 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.35s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:04 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.30s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:04 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.25s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:04 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.20s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:04 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.15s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:04 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.10s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:04 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.05s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:05 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=14.00s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:05 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.94s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:05 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.89s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:05 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.84s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:05 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.79s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:05 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.74s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:05 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.69s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:05 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.64s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:05 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.59s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:05 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.54s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:05 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.49s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:05 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.44s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:05 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.39s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:05 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.33s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:05 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.28s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:05 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.23s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:05 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.18s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:05 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.13s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:05 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.08s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:05 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=13.03s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:06 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.98s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:06 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.93s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:06 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.88s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:06 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.83s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:06 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.77s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:06 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.72s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:06 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.67s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:06 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.62s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:06 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.57s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:06 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.52s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:06 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.47s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:06 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.42s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:06 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.37s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:06 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.32s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:06 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.26s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:06 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.21s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:06 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.16s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:06 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.11s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:06 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.06s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:07 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=12.01s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:07 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=11.96s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:07 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=11.89s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:07 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=11.84s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:07 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=11.79s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:07 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=11.74s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:07 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=11.69s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:07 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=11.64s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:07 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=11.58s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:07 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=11.53s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:07 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=11.48s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:07 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=11.43s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:07 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=11.38s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:07 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=11.33s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:07 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=11.28s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:07 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=11.23s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:07 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=11.18s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:07 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=11.13s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:07 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=11.08s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:07 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=11.03s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:08 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=10.97s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:08 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=10.92s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:08 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=10.87s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:08 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=10.82s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:08 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=10.77s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:08 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=10.72s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:08 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=10.67s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:08 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=10.62s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:08 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=10.57s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:08 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=10.52s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:08 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=10.47s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:08 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=10.41s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:08 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=10.36s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:08 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=10.31s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:08 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=10.26s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:08 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=10.21s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:08 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=10.16s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:08 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=10.11s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:08 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=10.06s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:09 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=10.01s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:09 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=9.96s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:09 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=9.91s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:09 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=9.86s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:09 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=9.81s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:09 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=9.75s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:09 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=9.70s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:09 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=9.65s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:09 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=9.60s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:09 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=9.55s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:09 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=9.50s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:09 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=9.45s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:09 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=9.40s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:09 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=9.35s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:09 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=9.30s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:09 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=9.25s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:09 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=9.20s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:09 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=9.14s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:09 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=9.09s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:09 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=9.04s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:10 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=8.99s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:10 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=8.94s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:10 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=8.89s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:10 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=8.84s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:10 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=8.79s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:10 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=8.74s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:10 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=8.69s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:10 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=8.64s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:10 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=8.59s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:10 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=8.54s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:10 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=8.48s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:10 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=8.43s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:10 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=8.38s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:10 | INFO | traffic_light | SNAPSHOT mode=NORMAL state=N_NS_T_G N=GREEN | S=GREEN | E=RED | W=RED t_left=8.33s allowed=[NS_STRAIGHT,NS_RIGHT]
+2026-02-02 17:56:10 | INFO | traffic_light | Application stopped (cli).

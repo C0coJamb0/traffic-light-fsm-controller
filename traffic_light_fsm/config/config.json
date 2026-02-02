@@ -1,0 +1,109 @@
+{
+  "_comment": [
+    "Конфигурация прототипа 'Traffic Light FSM' (диплом СПО).",
+    "",
+    "Файл задаёт:",
+    "  - длительности фаз (timings_sec) для NORMAL и EMERGENCY режимов",
+    "  - параметры режимов работы (modes)",
+    "  - опции безопасности (safety)",
+    "  - настройки логирования (logging)",
+    "",
+    "Примечание:",
+    "  JSON официально не поддерживает комментарии. Поле _comment добавлено",
+    "  только для удобства чтения и может быть удалено при строгой валидации."
+  ],
+
+  "timings_sec": {
+    "_comment": [
+      "Длительности задаются в секундах.",
+      "",
+      "Legacy-поля (ns_green/ns_yellow/ew_green/ew_yellow) сохранены для совместимости",
+      "и могут использоваться как значения по умолчанию для through-фаз, если новые поля отсутствуют.",
+      "",
+      "Новые поля (ns_through_*, ns_left_*, ew_through_*, ew_left_*) используются текущей FSM:",
+      "  - through  = прямое движение + направо по оси",
+      "  - left     = защищённая стрелка налево",
+      "  - all_red  = вставка 'всё красное' между фазами",
+      "  - blink_period = период мигания в аварийном режиме"
+    ],
+
+    "ns_green": 15,
+    "ns_yellow": 3,
+    "ew_green": 15,
+    "ew_yellow": 3,
+
+    "ns_through_green": 15,
+    "ns_through_yellow": 3,
+    "ns_left_green": 6,
+    "ns_left_yellow": 2,
+
+    "ew_through_green": 15,
+    "ew_through_yellow": 3,
+    "ew_left_green": 6,
+    "ew_left_yellow": 2,
+
+    "all_red": 1,
+    "blink_period": 1.0
+  },
+
+  "modes": {
+    "_comment": [
+      "Настройки режимов работы контроллера.",
+      "",
+      "default_mode задаёт стартовый режим при запуске:",
+      "  - NORMAL / EMERGENCY / MANUAL"
+    ],
+
+    "default_mode": "NORMAL",
+
+    "emergency": {
+      "_comment": [
+        "Аварийный режим (EMERGENCY).",
+        "",
+        "В текущей реализации используется мигающий жёлтый сигнал.",
+        "Поля blink_color и blink_behavior оставлены для полноты описания."
+      ],
+      "blink_color": "YELLOW",
+      "blink_behavior": "ON_OFF"
+    },
+
+    "manual": {
+      "_comment": [
+        "Ручной режим (MANUAL).",
+        "",
+        "start_state — информационное поле (входное состояние фиксировано как M_ALL_RED).",
+        "safe_switch_via_all_red — если true, то при переходе между конфликтующими группами",
+        "в MANUAL вставляется безопасный шаг ALL_RED."
+      ],
+      "start_state": "ALL_RED",
+      "safe_switch_via_all_red": true
+    }
+  },
+
+  "safety": {
+    "_comment": [
+      "Опции безопасности.",
+      "",
+      "forbid_conflicting_greens — логическая опция (оставлена для расширения правил безопасности).",
+      "force_all_red_on_mode_change — если true и all_red > 0, то при смене режима",
+      "добавляется промежуточная фаза ALL_RED."
+    ],
+    "forbid_conflicting_greens": true,
+    "force_all_red_on_mode_change": false
+  },
+
+  "logging": {
+    "_comment": [
+      "Настройки логирования.",
+      "",
+      "level: CRITICAL / ERROR / WARNING / INFO / DEBUG",
+      "to_console: выводить в консоль",
+      "to_file: писать в файл",
+      "file_path: путь к файлу (может быть относительным)"
+    ],
+    "level": "INFO",
+    "to_console": true,
+    "to_file": true,
+    "file_path": "traffic_light.log"
+  }
+}
